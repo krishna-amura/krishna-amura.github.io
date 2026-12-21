@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ramakrishnan A M · Software Engineer</title>
+<meta name="description" content="Software engineer working with Python, backend systems, AWS and LLM applications.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #fafaf8; --card: #ffffff; --text: #1c2024; --muted: #5c646d;
+    --line: #e4e4df; --accent: #0b57d0; --chip: #eef2f8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1216; --card: #171b21; --text: #e8eaed; --muted: #9aa3ad;
+      --line: #2a3038; --accent: #8ab4f8; --chip: #212833;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  nav { border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; flex-wrap: wrap; gap: 20px; padding-top: 14px; padding-bottom: 14px; }
+  nav a { color: var(--muted); font-size: 14px; }
+  header { padding: 72px 0 40px; }
+  h1 { font-size: clamp(32px, 6vw, 48px); line-height: 1.15; margin: 0 0 8px; letter-spacing: -0.02em; }
+  .role { font-size: 19px; color: var(--muted); margin: 0 0 20px; }
+  .intro { max-width: 62ch; margin: 0 0 28px; }
+  .links { display: flex; flex-wrap: wrap; gap: 12px; }
+  .links a { border: 1px solid var(--line); background: var(--card); border-radius: 8px; padding: 8px 16px; font-size: 14px; }
+  section { padding: 36px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); margin: 0 0 20px; }
+  h3 { font-size: 18px; margin: 0 0 6px; line-height: 1.35; }
+  .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; display: flex; flex-direction: column; }
+  .card p { margin: 0 0 14px; color: var(--muted); font-size: 15px; }
+  .card .foot { margin-top: auto; font-size: 14px; }
+  .card .foot a { margin-right: 14px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; padding: 0; list-style: none; }
+  .tags li { background: var(--chip); border-radius: 999px; padding: 2px 10px; font-size: 13px; }
+  dl { display: grid; grid-template-columns: 170px 1fr; gap: 14px 20px; margin: 0; }
+  dt { font-weight: 600; }
+  dd { margin: 0; }
+  dd .tags { margin: 0; }
+  .certs { margin: 0; padding: 0; list-style: none; }
+  .certs li { padding: 9px 0; border-bottom: 1px solid var(--line); }
+  .certs li:last-child { border-bottom: 0; }
+  footer { border-top: 1px solid var(--line); padding: 28px 0 48px; color: var(--muted); font-size: 14px; }
+  @media (max-width: 560px) {
+    header { padding-top: 48px; }
+    dl { grid-template-columns: 1fr; gap: 6px; }
+    dd { margin-bottom: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#education">Education</a>
+  </div>
+</nav>
+
+<main class="wrap">
+  <header>
+    <h1>Ramakrishnan A M</h1>
+    <p class="role">Software Engineer · AI and backend · Chennai, India</p>
+    <p class="intro">I have 4+ years of software engineering experience in Python, backend systems and AWS.
+      I build LLM applications: retrieval-augmented generation, document extraction, evaluation and observability.</p>
+    <div class="links">
+      <a href="https://github.com/krishna-amura">GitHub</a>
+      <a href="https://www.linkedin.com/in/krishna-amura/">LinkedIn</a>
+      <a href="https://www.credly.com/users/ramakrishnan-a-m">Credly</a>
+    </div>
+  </header>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Hybrid CNN-ELM anomaly detection</h3>
+        <p>Water quality anomaly detection that pairs CNN feature extraction with an Extreme Learning Machine classifier. Published research.</p>
+        <ul class="tags"><li>Python</li><li>TensorFlow</li><li>NumPy</li></ul>
+        <div class="foot">
+          <a href="https://github.com/krishna-amura/Water-Quality-Anomaly-Detection">Code</a>
+          <a href="https://doi.org/10.30955/gnj.003923">Paper (Global NEST Journal)</a>
+        </div>
+      </article>
+      <article class="card">
+        <h3>Student code review feedback generator</h3>
+        <p>Grades student Python submissions out of 10 using features from the syntax tree, and suggests improvements.</p>
+        <ul class="tags"><li>Python</li><li>Streamlit</li><li>scikit-learn</li></ul>
+      </article>
+      <article class="card">
+        <h3>Iloomi</h3>
+        <p>A local-first personal knowledge graph that connects saved notes, bookmarks and PDFs. In progress.</p>
+        <ul class="tags"><li>FastAPI</li><li>Celery</li><li>ChromaDB</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl>
+      <dt>AI / ML</dt>
+      <dd><ul class="tags"><li>LLMs</li><li>RAG</li><li>Amazon Bedrock</li><li>SageMaker</li><li>Langfuse</li><li>LLM evaluation</li><li>TensorFlow</li></ul></dd>
+      <dt>Languages</dt>
+      <dd><ul class="tags"><li>Python</li><li>SQL</li><li>Java</li></ul></dd>
+      <dt>Backend and data</dt>
+      <dd><ul class="tags"><li>FastAPI</li><li>Django</li><li>REST APIs</li><li>PostgreSQL</li><li>Redis</li><li>PySpark</li><li>Snowflake</li></ul></dd>
+      <dt>Cloud</dt>
+      <dd><ul class="tags"><li>AWS</li><li>ECS</li><li>Lambda</li><li>Glue</li><li>S3</li><li>Textract</li><li>Comprehend</li><li>OpenSearch</li><li>IAM</li><li>VPC</li><li>RDS</li></ul></dd>
+      <dt>DevOps</dt>
+      <dd><ul class="tags"><li>Docker</li><li>Kubernetes</li><li>Terraform</li><li>GitLab CI</li><li>Jenkins</li><li>GitOps</li></ul></dd>
+      <dt>Exploring</dt>
+      <dd><ul class="tags"><li>Agentic AI</li><li>Rust</li><li>Linux kernel</li><li>System design</li><li>DSA</li></ul></dd>
+    </dl>
+  </section>
+
+  <section id="certifications">
+    <h2>Certifications · 2026</h2>
+    <ul class="certs">
+      <li><a href="https://www.credly.com/badges/6f6da440-2308-41c1-a640-453cc8487d88">AWS Certified Generative AI Developer - Professional</a></li>
+      <li><a href="https://www.credly.com/badges/d3f6acee-bc03-4c70-bff6-dbdec0901b1c">AWS Certified Machine Learning Engineer - Associate</a></li>
+      <li><a href="https://www.credly.com/badges/4e9587cf-26d2-4585-b105-3b29eceb744e">AWS Certified Solutions Architect - Associate</a></li>
+      <li><a href="https://www.credly.com/badges/a68499d1-f836-4e58-9f9f-5ea386cc28a2">AWS Certified AI Practitioner</a></li>
+      <li><a href="https://www.credly.com/badges/f850f6b3-bd83-41bd-8a41-25738069cd81">AWS Agentic AI Demonstrated (microcredential)</a></li>
+      <li><a href="https://achieve.snowflake.com/380492c6-0f1f-4cfc-a48a-ca0d68bdbaa5">SnowPro Core</a></li>
+    </ul>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <h3>B.E. Computer Science and Engineering</h3>
+    <p>Sri Sivasubramaniya Nadar College of Engineering, Chennai · 2018-2022 · CGPA 9.28/10</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Ramakrishnan A M · <a href="https://www.linkedin.com/in/krishna-amura/">Get in touch on LinkedIn</a></div>
+</footer>
+
+</body>
+</html>
