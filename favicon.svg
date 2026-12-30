@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  favicon.svg: the "K" mark for the portfolio (also reused as the nav logo).
+
+  Why SVG: it is vector, so one small file stays sharp at 16px (browser tab)
+  and at 180px+ (bookmarks, home-screen shortcuts, the nav logo).
+
+  viewBox="0 0 64 64" defines our own 64x64 drawing grid; the browser scales it
+  to whatever size it needs, so every number below is in that grid.
+
+  Style: instead of plain round strokes, the K is built from three FILLED
+  polygons with sharp, slanted cuts. Angled ends give it a sporty, "italic
+  display type" feel that a stroked line cannot, and the three pieces let us
+  give each part of the letter its own colour.
+  Palette: black tile, blue spine + arm, red leg (matches the site theme).
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!--
+    Black tile (the page's dark background colour) with rounded corners so it
+    reads as an app icon. A thin blue inner outline adds a crisp edge and
+    keeps the tile visible even on a black browser tab bar.
+  -->
+  <rect width="64" height="64" rx="14" fill="#04060c"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" fill="none"
+        stroke="#3b6cff" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!--
+    Spine: a tall blue bar. Its top is cut on a slant (the left corner sits
+    lower than the right) for the stylised look. Points, in order:
+    top-left, top-right, bottom-right, bottom-left.
+  -->
+  <polygon points="15,17 27,11 27,53 15,53" fill="#3b6cff"/>
+
+  <!--
+    Upper arm: a lighter blue slab leaving the spine's middle and sweeping up
+    to the top right, ending in a horizontal cut. A lighter blue than the
+    spine separates the two shapes visually without needing a gap.
+  -->
+  <polygon points="27,33 42,11 56,11 37,37" fill="#60a5fa"/>
+
+  <!--
+    Leg: the red diagonal kicking out to the bottom right, starting from the
+    arm/spine junction and ending on a flat baseline that lines up with the
+    spine's bottom (y=53), so the letter sits on one clean base.
+  -->
+  <polygon points="30,38 38,29 57,53 41,53" fill="#ef4444"/>
+</svg>
